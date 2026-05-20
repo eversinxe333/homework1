@@ -1,0 +1,41 @@
+Script started on 2026-05-20 08:18:42+05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="28"]
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ pwd
+[?2004l/home/nxwhere
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ cd /etc
+[?2004l[?2004h]0;nxwhere@ever333: /etc[01;32mnxwhere@ever333[00m:[01;34m/etc[00m$ ls
+[?2004l[0m[01;34mPackageKit[0m              [01;34mdbus-1[0m          host.conf       mke2fs.conf          [01;34mrc0.d[0m          subuid
+[01;34mX11[0m                     [01;34mdconf[0m           hostname        [01;34mmodprobe.d[0m           [01;34mrc1.d[0m          subuid-
+adduser.conf            debconf.conf    hosts           modules              [01;34mrc2.d[0m          sudo.conf
+[01;34malternatives[0m            debian_version  [01;34minit.d[0m          [01;34mmodules-load.d[0m       [01;34mrc3.d[0m          sudo_logsrvd.conf
+[01;34mapparmor[0m                [01;34mdefault[0m         inputrc         [01;36mmtab[0m                 [01;34mrc4.d[0m          sudoers
+[01;34mapparmor.d[0m              deluser.conf    issue           nanorc               [01;34mrc5.d[0m          [01;34msudoers.d[0m
+[01;34mapport[0m                  [01;34mdepmod.d[0m        issue.net       netconfig            [01;34mrc6.d[0m          [01;34msupercat[0m
+[01;34mapt[0m                     [01;34mdhcp[0m            [01;34mkernel[0m          [01;34mnetplan[0m              [01;34mrcS.d[0m          [01;34msysctl.d[0m
+bash.bashrc             dhcpcd.conf     [01;34mlandscape[0m       [01;34mnetwork[0m              [01;36mresolv.conf[0m    [01;34msystemd[0m
+bash_completion         [01;34mdpkg[0m            ld.so.cache     [01;34mnetworkd-dispatcher[0m  [01;36mrmt[0m            [01;34mterminfo[0m
+[01;34mbash_completion.d[0m       e2scrub.conf    ld.so.conf      networks             rpc            timezone
+bindresvport.blacklist  environment     [01;34mld.so.conf.d[0m    [01;34mnewt[0m                 rsyslog.conf   [01;34mtmpfiles.d[0m
+[01;34mbinfmt.d[0m                [01;34menvironment.d[0m   [01;34mldap[0m            nsswitch.conf        [01;34mrsyslog.d[0m      [01;34mubuntu-advantage[0m
+[01;34mbyobu[0m                   ethertypes      legal           [01;34mopt[0m                  screenrc       ucf.conf
+[01;34mca-certificates[0m         [01;34mfonts[0m           libaudit.conf   [01;36mos-release[0m           [01;34msecurity[0m       [01;34mudev[0m
+ca-certificates.conf    fstab           locale.conf     pam.conf             [01;34mselinux[0m        [01;34mupdate-manager[0m
+[01;34mchrony[0m                  fuse.conf       locale.gen      [01;34mpam.d[0m                [01;34msensors.d[0m      [01;34mupdate-motd.d[0m
+[01;34mcloud[0m                   gai.conf        [01;36mlocaltime[0m       passwd               sensors3.conf  [01;36mvconsole.conf[0m
+[01;34mconsole-setup[0m           [01;34mglvnd[0m           [01;34mlogcheck[0m        passwd-              services       [01;34mvim[0m
+[01;34mcredstore[0m               [01;34mgnutls[0m          login.defs      [01;34mperl[0m                 [01;34msgml[0m           [01;36mvtrgb[0m
+[01;34mcredstore.encrypted[0m     gprofng.rc      logrotate.conf  [01;34mpm[0m                   shadow         [01;34mvulkan[0m
+[01;34mcron.d[0m                  [01;34mgroff[0m           [01;34mlogrotate.d[0m     [01;34mpolkit-1[0m             shadow-        wgetrc
+[01;34mcron.daily[0m              group           lsb-release     [01;34mppp[0m                  shells         wsl-distribution.conf
+[01;34mcron.hourly[0m             group-          machine-id      profile              [01;34mskel[0m           wsl.conf
+[01;34mcron.monthly[0m            gshadow         magic           [01;34mprofile.d[0m            [01;34mssh[0m            xattr.conf
+[01;34mcron.weekly[0m             gshadow-        magic.mime      protocols            [01;34mssl[0m            [01;34mxdg[0m
+[01;34mcron.yearly[0m             [01;34mgss[0m             manpath.config  [01;34mpython3[0m              subgid         [01;34mxml[0m
+crontab                 [01;34mgtk-3.0[0m         mime.types      [01;34mpython3.14[0m           subgid-        zsh_command_not_found
+[?2004h]0;nxwhere@ever333: /etc[01;32mnxwhere@ever333[00m:[01;34m/etc[00m$ cd /var/log
+[?2004l[?2004h]0;nxwhere@ever333: /var/log[01;32mnxwhere@ever333[00m:[01;34m/var/log[00m$ ls /usr/bin | wc -l
+[?2004l905
+[?2004h]0;nxwhere@ever333: /var/log[01;32mnxwhere@ever333[00m:[01;34m/var/log[00m$ cd
+[?2004l[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ exit
+[?2004lexit
+
+Script done on 2026-05-20 08:19:41+05:00 [COMMAND_EXIT_CODE="0"]
