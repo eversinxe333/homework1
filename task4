@@ -1,0 +1,15 @@
+Script started on 2026-05-20 09:36:44+05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="28"]
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ sleep 300 &
+[?2004l[1] 2760
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ pgrep sleep
+[?2004l2760
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ ps aux | grep sleep
+[?2004lnxwhere     2760  0.0  0.0  16104  7388 pts/2    S    09:36   0:00 [01;31m[Ksleep[m[K 300
+nxwhere     2763  0.0  0.0   4120  2288 pts/2    S+   09:37   0:00 grep --color=auto [01;31m[Ksleep[m[K
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ kill 2760
+[?2004l[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ pgrep sleep
+[?2004l[1]+  Terminated                 sleep 300
+[?2004h]0;nxwhere@ever333: ~[01;32mnxwhere@ever333[00m:[01;34m~[00m$ exit
+[?2004lexit
+
+Script done on 2026-05-20 09:37:48+05:00 [COMMAND_EXIT_CODE="1"]
